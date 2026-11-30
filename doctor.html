@@ -324,7 +324,7 @@
                     <div class="medicine-menu">
                         ${medicines.map(med => `
                             <div class="medicine-item" onclick="seleccionarMedicamento('${med}')">
-                                <img src="imagenes/${med}.png" alt="${med}" onerror="this.src='imagenes/placeholder.png'">
+                                <img src="imagenes/${med}.webp" alt="${med}" onerror="this.onerror=null; this.src='imagenes/placeholder.png'">
                                 <div>${med}</div>
                             </div>
                         `).join('')}
@@ -373,7 +373,7 @@
             for (let i = 0; i < 3; i++) {
                 const slot = document.getElementById(`slot${i}`);
                 if (selectedMeds[i]) {
-                    slot.innerHTML = `<img src="imagenes/${selectedMeds[i]}.png" alt="${selectedMeds[i]}" onerror="this.src='imagenes/placeholder.png'"><span>${selectedMeds[i]}</span>`;
+                    slot.innerHTML = `<img src="imagenes/${selectedMeds[i]}.webp" alt="${selectedMeds[i]}" onerror="this.onerror=null; this.src='imagenes/placeholder.png'"><span>${selectedMeds[i]}</span>`;
                 } else {
                     slot.innerHTML = "Vacío";
                 }
